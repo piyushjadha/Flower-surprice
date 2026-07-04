@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I'm Sorry, Snehal ❤️</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    background:linear-gradient(135deg,#ffd6e7,#ffeff5);
+    font-family:Arial,sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.card{
+    width:90%;
+    max-width:600px;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+    text-align:center;
+    animation:fadeIn 1.5s ease;
+}
+
+h1{
+    color:#ff3b7d;
+}
+
+p{
+    color:#444;
+    line-height:1.8;
+    font-size:18px;
+}
+
+button{
+    margin-top:20px;
+    padding:12px 30px;
+    border:none;
+    border-radius:30px;
+    background:#ff3b7d;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ff1765;
+}
+
+#extra{
+    display:none;
+    margin-top:20px;
+    color:#555;
+    animation:fadeIn 1s;
+}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(20px);}
+to{opacity:1;transform:translateY(0);}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>I'm Really Sorry, Snehal ❤️</h1>
+
+<p>
+Mala mahit nahi ki tu atta majhyavar kharach ragavli ahes ki nahi...
+Pan jar majhya bolnyamule tula vait vatla asel,
+tar tyasathi mi manapasun sorry. 🥺
+</p>
+
+<p>
+Majha uddesh kadhich tula dukhavnyacha navhta.
+Kadhi kadhi majhya mazaket shabda jast nighun jatat,
+pan tyacha arth asa kadhich nasto ki mi tuzhi feelings ignore karto.
+</p>
+
+<p>
+Tu hasli ki divas changla jato...
+Ani tu naraz asli ki kahi tari adhur rahilyasarkha vatat.
+Mhanun ek chance de...
+Mi majhi chuk sudharayla tayar aahe.
+</p>
+
+<button onclick="showMessage()">Click Here ❤️</button>
+
+<div id="extra">
+<h2>One Last Thing...</h2>
+
+<p>
+Promise karto,
+punha asa kahi bolnyapoorvi don vela vichar karin.
+</p>
+
+<p>
+Fakt evdhach mhanych hota...
+Please has na once... 😊❤️
+Karana tujhya smile peksha sundar goshta mala ajun sapadleli nahi.
+</p>
+
+<p style="font-size:20px;color:#ff3b7d;">
+I'm Sorry, Snehal. ❤️
+</p>
+
+</div>
+
+</div>
+
+<script>
+function showMessage(){
+document.getElementById("extra").style.display="block";
+}
+</script>
+
+</body>
+</html>
